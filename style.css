@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    background: #0077b6;
+    color: rgb(69, 61, 222);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    background: #90e0ef;
+    text-align: center;
+    padding: 50px;
+}
+
+.emergency {
+    background: red;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment - CityCare Hospital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .appointment-section {
+            padding: 50px 20px;
+            background: linear-gradient(to right, #e0f7fa, #ffffff);
+        }
+
+        .appointment-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .appointment-info {
+            padding: 20px;
+        }
+
+        .appointment-info h2 {
+            color: #0077b6;
+        }
+
+        .appointment-info p {
+            margin: 15px 0;
+            color: #555;
+        }
+
+        .appointment-form {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .appointment-form input,
+        .appointment-form select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .appointment-form button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background: #0077b6;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .appointment-form button:hover {
+            background: #023e8a;
+        }
+
+        @media(max-width: 768px) {
+            .appointment-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CityCare Hospital</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="services.html">Services</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="appointment-section">
+    <div class="appointment-container">
+
+        <div class="appointment-info">
+            <h2>Book Your Appointment</h2>
+            <p>
+                Schedule a consultation with our experienced doctors.
+                We provide high-quality medical care with modern facilities.
+            </p>
+            <p>✔ Easy booking process</p>
+            <p>✔ Instant confirmation</p>
+            <p>✔ 24/7 Support</p>
+        </div>
+
+        <div class="appointment-form">
+            <form id="appointmentForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+
+                <select id="doctor" required>
+                    <option value="">Select Doctor</option>
+                    <option>Dr. John Smith - Cardiologist</option>
+                    <option>Dr. Sarah Johnson - Neurologist</option>
+                    <option>Dr. Arjun Rao - Orthopedic</option>
+                </select>
+
+                <input type="date" id="date" required>
+
+                <select id="time" required>
+                    <option value="">Select Time</option>
+                    <option>09:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>02:00 PM</option>
+                    <option>04:00 PM</option>
+                </select>
+
+                <button type="submit">Confirm Appointment</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<scrip

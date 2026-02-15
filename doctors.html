@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Doctors - CityCare Hospital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .doctor-section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .doctor-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .doctor-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .doctor-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #0077b6;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+        }
+
+        .specialization {
+            color: #0077b6;
+            font-weight: bold;
+        }
+
+        .experience {
+            color: gray;
+            margin: 10px 0;
+        }
+
+        .book-btn {
+            background: #0077b6;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .book-btn:hover {
+            background: #023e8a;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CityCare Hospital</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="services.html">Services</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="doctor-section">
+    <h2>Meet Our Expert Doctors</h2>
+
+    <div class="doctor-container">
+
+        <div class="doctor-card">
+            <div class="doctor-img">JS</div>
+            <h3>Dr. Pradeep</h3>
+            <p class="specialization">Cardiologist</p>
+            <p class="experience">15 Years Experience</p>
+            <button class="book-btn" onclick="location.href='appointments.html'">
+                Book Appointment
+            </button>
+        </div>
+
+        <div class="doctor-card">
+            <div class="doctor-img">SJ</div>
+            <h3>Dr. Roopasree</h3>
+            <p class="specialization">Neurologist</p>
+            <p class="experience">12 Years Experience</p>
+            <button class="book-btn" onclick="location.href='appointments.html'">
+                Book Appointment
+            </button>
+        </div>
+
+        <div class="doctor-card">
+            <div class="doctor-img">AR</div>
+            <h3>Dr. Ashwin</h3>
+            <p class="specialization">Orthopedic Surgeon</p>
+            <p class="experience">10 Years Experience</p>
+            <button class="book-btn" onclick="location.href='appointments.html'">
+                Book Appointment
+            </button>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

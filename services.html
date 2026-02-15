@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Services - CityCare Hospital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .services-section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .service-title {
+            color: #0077b6;
+            margin-bottom: 10px;
+        }
+
+        .service-desc {
+            color: gray;
+            font-size: 14px;
+        }
+
+        .learn-btn {
+            margin-top: 15px;
+            padding: 8px 15px;
+            border: none;
+            background: #0077b6;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .learn-btn:hover {
+            background: #023e8a;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CityCare Hospital</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="services.html">Services</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="services-section">
+    <h2>Our Medical Services</h2>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <div class="service-icon">❤️</div>
+            <h3 class="service-title">Cardiology</h3>
+            <p class="service-desc">
+                Advanced heart care services including diagnosis, treatment, and prevention of heart diseases.
+            </p>
+            <button class="learn-btn">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🧠</div>
+            <h3 class="service-title">Neurology</h3>
+            <p class="service-desc">
+                Specialized treatment for brain and nervous system disorders with expert neurologists.
+            </p>
+            <button class="learn-btn">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🦴</div>
+            <h3 class="service-title">Orthopedics</h3>
+            <p class="service-desc">
+                Comprehensive bone and joint care including surgeries and rehabilitation programs.
+            </p>
+            <button class="learn-btn">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🩺</div>
+            <h3 class="service-title">General Medicine</h3>
+            <p class="service-desc">
+                Complete primary healthcare services for all age groups with experienced physicians.
+            </p>
+            <button class="learn-btn">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚑</div>
+            <h3 class="service-title">Emergency Care</h3>
+            <p class="service-desc">
+                24/7 emergency services with quick response and fully equipped ambulance support.
+            </p>
+            <button class="learn-btn">Learn More</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🧪</div>
+            <h3 class="service-title">Laboratory</h3>
+            <p class="service-desc">
+                Advanced diagnostic lab services with accurate and fast test results.
+            </p>
+            <button class="learn-btn">Learn More</button>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

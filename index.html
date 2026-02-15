@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CityCare Hospital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #0077b6;
+            font-weight: bold;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(to right, #0077b6, #00b4d8);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            margin: 10px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #0077b6;
+        }
+
+        .btn-secondary {
+            background: #023e8a;
+            color: white;
+        }
+
+        /* FEATURES */
+        .features {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .feature-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            padding: 25px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+
+        /* EMERGENCY */
+        .emergency {
+            background: #d90429;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        /* STATS */
+        .stats {
+            padding: 60px 20px;
+            background: #f8f9fa;
+            text-align: center;
+        }
+
+        .stats-container {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .stat-box h3 {
+            font-size: 40px;
+            color: #0077b6;
+        }
+
+        footer {
+            background: #023e8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>CityCare Hospital</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="services.html">Services</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div>
+        <h1>Your Health Is Our Priority</h1>
+        <p>Providing world-class healthcare with advanced technology and expert doctors.</p>
+        <button class="btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+        <button class="btn-secondary" onclick="location.href='services.html'">Our Services</button>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <h2>Why Choose CityCare?</h2>
+    <div class="feature-container">
+
+        <div class="feature-box">
+            <h3>👨‍⚕️ Expert Doctors</h3>
+            <p>Highly qualified and experienced specialists in multiple fields.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🏥 Modern Facilities</h3>
+            <p>Advanced medical equipment and comfortable patient rooms.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>⏰ 24/7 Support</h3>
+            <p>Emergency and support services available anytime.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EMERGENCY -->
+<section class="emergency">
+    🚑 Emergency? Call Now: +91 9876543210
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <h2>Our Achievements</h2>
+    <div class="stats-container">
+        <div class="stat-box">
+            <h3>5000+</h3>
+            <p>Happy Patients</p>
+        </div>
+        <div class="stat-box">
+            <h3>50+</h3>
+            <p>Qualified Doctors</p>
+        </div>
+        <div class="stat-box">
+            <h3>20+</h3>
+            <p>Years Experience</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 CityCare Hospital | All Rights Reserved
+</footer>
+
+</body>
+</html>
